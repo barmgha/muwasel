@@ -12,8 +12,8 @@ Check the **Releases** and **Assets** section for the latest builds.
 
 | Platform | File | Direct Download |
 | :--- | :--- | :--- |
-| **Windows** | `Muwasel-Setup.exe` | [Download for Windows](YOUR_WINDOWS_LINK_HERE) |
-| **Android** | `Muwasel.apk` | [Download for Android](YOUR_ANDROID_LINK_HERE) |
+| **Windows** | `Muwasel-Setup.exe` | [Download for Windows](https://github.com/barmgha/muwasel/releases/download/app/Muwasel-Setup.exe) |
+| **Android** | `Muwasel.apk` | [Download for Android](https://github.com/barmgha/muwasel/releases/download/app/Muwasel.apk) |
 
 ## Verification & Notes
 - Always download files directly from official **Muwasel** releases.
