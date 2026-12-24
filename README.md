@@ -1,2 +1,20 @@
-# muwasel
-Muwasel is a social platform designed to counter digital fatigue and brain rot through intentional interactions, featuring a Help Me hub that connects people with verified organizations and trusted businesses.
+# Muwasel
+
+**Muwasel** is a social platform designed to counter digital fatigue and brain rot through intentional, meaningful interactions. It also features a dedicated **Help Me** hub that connects people with verified organizations and trusted businesses.
+
+## Key Features
+- **Anti-Brain Rot Experience** — Built to reduce mindless scrolling and encourage purposeful engagement.
+- **Help Me (ساعدني)** — A dedicated section where organizations and businesses can create verified accounts so users can reach trusted services and support directly.
+- **Trust & Verification** — Clear separation between regular profiles and verified organizations to keep interactions reliable and spam-free.
+
+## Downloads
+Check the **Releases** and **Assets** section for the latest builds.
+
+| Platform | File | Direct Download |
+| :--- | :--- | :--- |
+| **Windows** | `Muwasel-Setup.exe` | [Download for Windows](YOUR_WINDOWS_LINK_HERE) |
+| **Android** | `Muwasel.apk` | [Download for Android](YOUR_ANDROID_LINK_HERE) |
+
+## Verification & Notes
+- Always download files directly from official **Muwasel** releases.
+- Android builds are signed for release distribution; Windows installers may show a SmartScreen prompt on first run until reputation builds.
